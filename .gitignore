@@ -30,3 +30,18 @@
 *.exe
 *.out
 *.app
+
+
+#JetBrains Rider / ItelliJ
+.idea/
+.vsconfig
+.vs/
+
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
